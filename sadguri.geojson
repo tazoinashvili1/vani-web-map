@@ -1,0 +1,7 @@
+{
+"type": "FeatureCollection",
+"name": "Sadguri",
+"features": [
+{ "type": "Feature", "properties": { "id": 1, "ობიექტი ": "სადგური", "სახელწოდება": "ვანის ცენტრალური სადგური ", "x": "294511.3263045072", "y": 4662082.4001914645 }, "geometry": { "type": "Point", "coordinates": [ 42.5155936, 42.0839351 ] } }
+]
+}

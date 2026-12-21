@@ -1,0 +1,8 @@
+{
+"type": "FeatureCollection",
+"name": "Bankebi",
+"features": [
+{ "type": "Feature", "properties": { "id": 1, "ობიექტი": "ბანკი", "სახელწოდება": "tbc ბანკი", "x": 294203.4407573755, "y": 4662189.2724797698 }, "geometry": { "type": "Point", "coordinates": [ 42.511837, 42.0848162 ] } },
+{ "type": "Feature", "properties": { "id": 2, "ობიექტი": "ბანკი", "სახელწოდება": "საქართველოს ბანკი", "x": 294322.8623753147, "y": 4661969.7071220055 }, "geometry": { "type": "Point", "coordinates": [ 42.5133567, 42.0828718 ] } }
+]
+}

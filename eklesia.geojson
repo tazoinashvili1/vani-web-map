@@ -1,0 +1,7 @@
+{
+"type": "FeatureCollection",
+"name": "Eklesia",
+"features": [
+{ "type": "Feature", "properties": { "id": 1, "სახელწოდება": "ვანის საკათედრო ტაძარი", "x": 294214.43585807108 }, "geometry": { "type": "Point", "coordinates": [ 42.5120354, 42.0831424 ] } }
+]
+}

@@ -1,0 +1,7 @@
+{
+"type": "FeatureCollection",
+"name": "Saavadmyofo",
+"features": [
+{ "type": "Feature", "properties": { "id": 1, "ობიექტი": "საავადმყოფო", "სახელწოდება": "ვანის საავადმყოფო", "x": 293740.1755564207, "y": 4663292.7160109151 }, "geometry": { "type": "Point", "coordinates": [ 42.5058519, 42.0946234 ] } }
+]
+}
